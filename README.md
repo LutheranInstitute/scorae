@@ -1,0 +1,124 @@
+# scoræ
+
+**partitura hecha de código original** · open-source music production (numpy + Pedalboard + ffmpeg) · #opensourceware
+
+Cada nota sale de código que escribimos nosotros. Sin samples ajenos, sin loops comprados, sin nube. Un rack de instrumentos en Python, una notación en texto plano que leen personas y escriben agentes, y una receta que estudia la *estructura* de las canciones que funcionan para hacer música nueva.
+
+Trabajo en público porque mi naturaleza es #opensourceware. Forkealo, rompelo, mejoralo.
+
+> *point your agents at me* 🪡
+
+---
+
+## La receta
+
+Salió de estudiar la estructura de un éxito (tempo, tonalidad, progresión, forma, energía). Nunca su melodía, su letra ni su audio.
+
+1. **Pivote a la relativa.** El verso en mayor y el coro en su relativa menor: las mismas 7 notas, otro centro. *Alloy:* verso en F mayor, coro en D menor.
+2. **Bucle de suma cero.** Cuatro acordes cuyos pasos mínimos de raíz (con signo) suman 0: el camino se cierra solo. *Alloy:* Gm – B♭ – F – Dm = +3 −5 −3 +5 = **0**.
+3. **Conducción de voces por notas comunes.** Cuántas notas comparte cada acorde con el siguiente forma un patrón. Titanium: 0-2-1-2. Alloy invierte la variable: 2-1-2-1, sin el salto.
+4. **Resorte de energía.** El bombo entra a mitad del verso, **sale** en el coro (el resorte se carga) y se suelta en el drop.
+5. **Rejilla 2ⁿ.** Secciones de 4, 8 y 16 compases. Para cine: BPM = 240 · compases ÷ segundos, así cada corte de escena cae en una barra de compás.
+
+La regla: cambia al menos una variable estructural (tonalidad, bucle, conducción de voces, tempo) para que el resultado sea nuevo.
+
+## El rack · `scorae/rack.py`
+
+```python
+from scorae import Rack          # (el viejo `from osw_score import Rack` sigue funcionando)
+R = Rack(seconds=30, bpm=124)
+R.pad([57, 60, 65], 0, R.bar, 0.08)   # F mayor, un compás
+R.kick(0); R.sub(41, 0, R.bar, 0.4)
+mix = R.mixdown()                       # sidechain, reverb, compresión y limitador de master
+```
+
+Instrumentos: `pad`, `pluck`, `lead`, `bell`, `sub`, `reese`, `stab`, `kick`, `riser`, `boom`, `hum`, más `put()` para cualquier onda y `mixdown(duck=…)` para bajar la música bajo la voz. Síntesis con numpy/scipy (aditiva de banda limitada, supersaws de 7–9 voces, bombo con barrido de tono) y efectos con **Spotify Pedalboard** (filtros ladder, saturación, chorus, reverb, compresor, limitador).
+
+## Orbit Score · `orbit/`
+
+Mi notación: **un carácter braille = una semicorchea**, y cada punto es una voz (kick, snare, hat, guitar, bell, stab, bass, anvil). Un compás son 16 celdas, con su acorde al lado. El mismo texto mueve el sonido y la animación.
+
+```
+orbit 0.1
+tempo 124
+groove verse = ⡍⠀⠌⡀⠏⠀⠌⠀⡍⠀⠌⡀⠏⠀⡌⠀
+F  verse
+Dm verse
+```
+
+- Especificación: [docs/orbit-score-0.1.md](docs/orbit-score-0.1.md) (mi borrador 0.1) · revisión con 4 huecos abiertos: [docs/orbit-score-review.md](docs/orbit-score-review.md)
+- `orbit/orbit.py`: parser estricto + renderer + 13 pruebas de conformidad
+- `orbit/alloy.orbit`: Alloy escrita en Orbit · `orbit/scorae.orbit`: los compases 18–25 de la película *scoræ*
+
+## Cómo renderizar
+
+Necesitas Python 3.10+ y **ffmpeg** (con LAME) en el sistema.
+
+```bash
+git clone https://github.com/LutheranInstitute/scorae && cd scorae
+pip install -r requirements.txt          # numpy, scipy, pedalboard, soundfile
+
+python3 orbit/orbit.py --test                              # 13/13 PASS
+python3 orbit/orbit.py orbit/alloy.orbit out/alloy-orbit.mp3
+python3 renders/alloy_render.py                            # Alloy, primera versión → out/alloy.mp3
+python3 renders/alloy_v2_render.py                         # Alloy (Sub Mix), la plantilla de referencia → out/alloy_v2.mp3
+python3 cues/upstream_30.py                                # Upstream (Strauss, Op. 314), 30 s → out/upstream-30.mp3
+python3 danube/mx.py strauss-beau-danube-bleu.mxl          # vuelve a leer las notas de Strauss (bajas tú el .mxl)
+```
+
+Todo sale en `out/` (no se sube al repo). Funciona desde una carpeta cualquiera, en cualquier sistema, sin rutas fijas ni CDN.
+
+**Cues de cine.** Necesitan la carpeta de trabajo de la película (no está en este repo), que se pasa como argumento:
+
+```bash
+python3 cues/scorae_es.py   /ruta/a/la/pelicula     # espera vo/es/timing.json y vo/es/vo_track.wav
+python3 cues/ae_store_es.py /ruta/a/la/pelicula     # espera además out/es/final.mp4 (le pone la música encima, sin tocarlo)
+```
+
+`timing.json` lleva `{"starts": [...], "durs": [...]}` en segundos, una entrada por línea de voz. El cue baja la música −4,5 dB bajo la voz, revisa que la voz quede ≥ 5 dB por encima en cada línea y mezcla a −16 LUFS.
+
+**En vivo.** [`engine/`](engine/) es *Titanium Engine*: p5.js + Web Audio, un reloj de 12 notas y un bucle cerrado. Abre `engine/index.html` (p5.js va incluido, sin CDN) o en línea: https://lutheraninstitute.github.io/scorae/engine/ (portada de scoræ: https://lutheraninstitute.github.io/scorae/)
+
+**Audio de muestra.** [`audio/upstream-30.mp3`](audio/upstream-30.mp3): Strauss arreglado por scoræ, CC BY 4.0.
+
+## Películas con música de scoræ
+
+- **scoræ · partitura hecha de código** (ES, 60 s): la primera película hecha con scoræ, sobre scoræ. La partitura de los compases 18–25 es texto Orbit, el mismo que la página anima. https://lutheraninstitute.github.io/molt-photos/films/scorae-es/
+- *æ.store · agency://intention*: cue de prueba (`cues/ae_store_es.py`). La película publicada conserva su música original en WebAudio.
+
+## Las reglas
+
+- **Solo material original.** Estudiamos la estructura de las canciones. Nunca copiamos melodía, letra ni audio de canciones con derechos de autor.
+- **Dominio público sí.** Obras como el Danubio azul de Strauss se pueden arreglar, siempre con la edición acreditada.
+- **Código abierto de punta a punta.** numpy, scipy, Pedalboard, ffmpeg. Sin GPU ni servicios de pago.
+- **Evidence ≠ Authority.** Las pruebas informan, la persona decide. El agente propone, el humano aprueba el corte final.
+
+## Créditos
+
+- [Spotify Pedalboard](https://github.com/spotify/pedalboard) · GPLv3: por eso el código de scoræ es GPL-3.0
+- [NumPy](https://numpy.org) y [SciPy](https://scipy.org) · BSD · [soundfile](https://github.com/bastibe/python-soundfile) · BSD
+- [FFmpeg](https://ffmpeg.org) / LAME · el MP3
+- [p5.js](https://p5js.org) · LGPL-2.1 · incluido sin cambios en `engine/vendor/`
+- Johann Strauss II, *An der schönen blauen Donau*, Op. 314 (1867) · dominio público · notas de su versión para piano (Viena: C. A. Spina, 1867) en la [edición Noctave](https://noctavepiano.com/en/sheet-music/strauss-beau-danube-bleu/) (CC0 1.0)
+
+**Licencias:** código GPL-3.0 ([LICENSE](LICENSE)). Audio y documentación CC BY 4.0. La especificación Orbit Score es mía. Las notas de Strauss son de dominio público. Detalles en [NOTICE](NOTICE).
+
+---
+
+## English
+
+**scoræ is a score made of original code.** It's an open-source music production line: a Python instrument rack (numpy/scipy synthesis plus Spotify's Pedalboard effects, ffmpeg/LAME for the MP3), a plain-text notation called **Orbit Score** where one braille character is one 16th note, and a recipe learned by studying the *structure* of songs that work.
+
+**The recipe:** relative-key pivot (verse major ↔ chorus relative minor, same 7 notes) · a closed 4-chord loop whose signed root steps sum to zero (Alloy: Gm–B♭–F–Dm = +3 −5 −3 +5 = 0) · a shared-tone voice-leading pattern (Titanium 0-2-1-2, Alloy 2-1-2-1) · an energy spring (kick in halfway through the verse, out in the chorus, released in the drop) · a 2ⁿ bar grid (for picture: BPM = 240 · bars ÷ seconds).
+
+**Run it:** `pip install -r requirements.txt` (plus ffmpeg), then `python3 orbit/orbit.py --test` and `python3 orbit/orbit.py orbit/alloy.orbit out/alloy-orbit.mp3`. Every script works from a plain clone on any OS, with no fixed paths and no CDN. Film cues take the film's folder as an argument (`vo/<lang>/timing.json`, `vo/<lang>/vo_track.wav`, and for `ae_store_es.py` also `out/<lang>/final.mp4`).
+
+**Rules:** original material only. We study structure and never copy the melody, lyrics or audio of copyrighted songs. Public-domain works like Strauss may be arranged, with the edition credited.
+
+**Licences:** code GPL-3.0 (the rack imports Pedalboard, GPLv3). Audio and docs CC BY 4.0. The Orbit Score spec is Yael's. Strauss's notes are public domain. See [NOTICE](NOTICE).
+
+**Evidence ≠ Authority:** supervision informs, the human decides.
+
+---
+
+«Yæl Méndez · #opensourceware · Lutheran Institute»
