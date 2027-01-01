@@ -5,3 +5,5 @@ scipy
 pedalboard
 soundfile
 midiutil
+pyloudnorm   # tracks/sixteen-dots/render_sixteen_dots.py (LUFS)
+Pillow       # tracks/sixteen-dots/reel.py (braille reel frames)

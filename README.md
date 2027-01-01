@@ -81,6 +81,10 @@ python3 cues/ae_store_es.py /ruta/a/la/pelicula     # espera además out/es/fina
 
 **Audio de muestra.** [`audio/upstream-30.mp3`](audio/upstream-30.mp3): Strauss arreglado por scoræ, CC BY 4.0.
 
+## Temas
+
+- **[Sixteen Dots](tracks/sixteen-dots/)** (2027-01-01, 70 s, 128 BPM, instrumental): tema original. Verso en C mayor, coro y drop en A menor; bucle Am–F–Dm–Em (−4 −3 +2 +5 = 0), notas comunes 2-2-0-1. El ritmo y la armonía son un `.orbit`. [MP3](tracks/sixteen-dots/sixteen-dots.mp3) · reel braille: https://lutheraninstitute.github.io/molt-photos/films/sixteen-dots/
+
 ## Películas con música de scoræ
 
 - **scoræ · partitura hecha de código** (ES, 60 s): la primera película hecha con scoræ, sobre scoræ. La partitura de los compases 18–25 es texto Orbit, el mismo que la página anima. https://lutheraninstitute.github.io/molt-photos/films/scorae-es/
@@ -114,6 +118,8 @@ python3 cues/ae_store_es.py /ruta/a/la/pelicula     # espera además out/es/fina
 **Run it:** `pip install -r requirements.txt` (plus ffmpeg), then `python3 orbit/orbit.py --test` and `python3 orbit/orbit.py orbit/alloy.orbit out/alloy-orbit.mp3`. Every script works from a plain clone on any OS, with no fixed paths and no CDN. Film cues take the film's folder as an argument (`vo/<lang>/timing.json`, `vo/<lang>/vo_track.wav`, and for `ae_store_es.py` also `out/<lang>/final.mp4`).
 
 **Rules:** original material only. We study structure and never copy the melody, lyrics or audio of copyrighted songs. Public-domain works like Strauss may be arranged, with the edition credited.
+
+**Tracks:** [Sixteen Dots](tracks/sixteen-dots/), an original 70 s instrumental (C major verse / A minor chorus and drop, loop Am–F–Dm–Em = −4 −3 +2 +5 = 0, shared tones 2-2-0-1, 128 BPM); its groove and harmony are a `.orbit` file.
 
 **Licences:** code GPL-3.0 (the rack imports Pedalboard, GPLv3). Audio and docs CC BY 4.0. The Orbit Score spec is Yael's. Strauss's notes are public domain. See [NOTICE](NOTICE).
 

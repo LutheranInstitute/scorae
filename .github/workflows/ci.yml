@@ -24,6 +24,11 @@ jobs:
           mkdir -p out
           python3 orbit/orbit_midi.py --test
           python3 orbit/orbit_midi.py orbit/alloy.orbit out/alloy-orbit.mid
+      - name: Sixteen Dots · parse the .orbit (no full render in CI)
+        run: |
+          python3 orbit/orbit_midi.py tracks/sixteen-dots/sixteen-dots.orbit out/sixteen-dots.mid
+          python3 -c "import sys; sys.path.insert(0,'orbit'); import orbit; s=orbit.parse(open('tracks/sixteen-dots/sixteen-dots.orbit',encoding='utf-8').read()); assert len(s['bars'])==36 and s['tempo']==128, s['tempo']; print('sixteen-dots OK', len(s['bars']), 'bars')"
+          cmp out/sixteen-dots.mid tracks/sixteen-dots/sixteen-dots.mid && echo "MIDI matches the committed file"
       - name: Quick render of alloy.orbit (proves the rack imports)
         run: |
           python3 orbit/orbit.py orbit/alloy.orbit out/alloy-orbit.mp3
