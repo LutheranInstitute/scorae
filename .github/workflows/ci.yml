@@ -19,6 +19,11 @@ jobs:
         run: pip install -r requirements.txt
       - name: Orbit Score conformance tests (13/13)
         run: python3 orbit/orbit.py --test
+      - name: Orbit → MIDI tests
+        run: |
+          mkdir -p out
+          python3 orbit/orbit_midi.py --test
+          python3 orbit/orbit_midi.py orbit/alloy.orbit out/alloy-orbit.mid
       - name: Quick render of alloy.orbit (proves the rack imports)
         run: |
           python3 orbit/orbit.py orbit/alloy.orbit out/alloy-orbit.mp3
@@ -27,4 +32,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: alloy-orbit-mp3
-          path: out/alloy-orbit.mp3
+          path: |
+            out/alloy-orbit.mp3
+            out/alloy-orbit.mid
