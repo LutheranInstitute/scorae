@@ -1,0 +1,436 @@
+[
+{
+"section": "DELTA",
+"measure": 1,
+"meter": "6/8",
+"chord": "A",
+"groove": "dawn"
+},
+{
+"section": "DELTA",
+"measure": 2,
+"meter": "6/8",
+"chord": "A",
+"groove": "dawn"
+},
+{
+"section": "DELTA",
+"measure": 3,
+"meter": "6/8",
+"chord": "A",
+"groove": "dawnh"
+},
+{
+"section": "DELTA",
+"measure": 4,
+"meter": "6/8",
+"chord": "A",
+"groove": "dawnh"
+},
+{
+"section": "DELTA",
+"measure": 42,
+"meter": "3/4",
+"chord": "A",
+"groove": "waltz"
+},
+{
+"section": "DELTA",
+"measure": 43,
+"meter": "3/4",
+"chord": "A",
+"groove": "waltz"
+},
+{
+"section": "DELTA",
+"measure": 44,
+"meter": "3/4",
+"chord": "A",
+"groove": "waltz"
+},
+{
+"section": "W1",
+"measure": 45,
+"meter": "3/4",
+"chord": "D",
+"groove": "waltz"
+},
+{
+"section": "W1",
+"measure": 46,
+"meter": "3/4",
+"chord": "D",
+"groove": "waltz"
+},
+{
+"section": "W1",
+"measure": 47,
+"meter": "3/4",
+"chord": "D",
+"groove": "waltz"
+},
+{
+"section": "W1",
+"measure": 48,
+"meter": "3/4",
+"chord": "D",
+"groove": "waltz"
+},
+{
+"section": "W1",
+"measure": 49,
+"meter": "3/4",
+"chord": "D",
+"groove": "waltz"
+},
+{
+"section": "W1",
+"measure": 50,
+"meter": "3/4",
+"chord": "A",
+"groove": "waltz"
+},
+{
+"section": "W1",
+"measure": 51,
+"meter": "3/4",
+"chord": "A",
+"groove": "waltz"
+},
+{
+"section": "W1",
+"measure": 52,
+"meter": "3/4",
+"chord": "A",
+"groove": "waltzt"
+},
+{
+"section": "PUERTAS DE HIERRO",
+"measure": 116,
+"meter": "3/4",
+"chord": "Bb",
+"groove": "gate"
+},
+{
+"section": "PUERTAS DE HIERRO",
+"measure": 117,
+"meter": "3/4",
+"chord": "Bb",
+"groove": "gate"
+},
+{
+"section": "PUERTAS DE HIERRO",
+"measure": 118,
+"meter": "3/4",
+"chord": "Eb",
+"groove": "gate"
+},
+{
+"section": "PUERTAS DE HIERRO",
+"measure": 119,
+"meter": "3/4",
+"chord": "Eb",
+"groove": "gate"
+},
+{
+"section": "PUERTAS DE HIERRO",
+"measure": 120,
+"meter": "3/4",
+"chord": "F",
+"groove": "gate"
+},
+{
+"section": "PUERTAS DE HIERRO",
+"measure": 121,
+"meter": "3/4",
+"chord": "F",
+"groove": "gate"
+},
+{
+"section": "PUERTAS DE HIERRO",
+"measure": 122,
+"meter": "3/4",
+"chord": "Bb",
+"groove": "gate"
+},
+{
+"section": "PUERTAS DE HIERRO",
+"measure": 123,
+"meter": "3/4",
+"chord": "F",
+"groove": "gate"
+},
+{
+"section": "BELGRADO\u2013BUDAPEST",
+"measure": 149,
+"meter": "3/4",
+"chord": "G",
+"groove": "lively"
+},
+{
+"section": "BELGRADO\u2013BUDAPEST",
+"measure": 150,
+"meter": "3/4",
+"chord": "G",
+"groove": "lively"
+},
+{
+"section": "BELGRADO\u2013BUDAPEST",
+"measure": 151,
+"meter": "3/4",
+"chord": "G",
+"groove": "lively"
+},
+{
+"section": "BELGRADO\u2013BUDAPEST",
+"measure": 152,
+"meter": "3/4",
+"chord": "G",
+"groove": "lively"
+},
+{
+"section": "BELGRADO\u2013BUDAPEST",
+"measure": 153,
+"meter": "3/4",
+"chord": "G",
+"groove": "lively"
+},
+{
+"section": "BELGRADO\u2013BUDAPEST",
+"measure": 154,
+"meter": "3/4",
+"chord": "G",
+"groove": "lively"
+},
+{
+"section": "BELGRADO\u2013BUDAPEST",
+"measure": 155,
+"meter": "3/4",
+"chord": "D",
+"groove": "lively"
+},
+{
+"section": "BELGRADO\u2013BUDAPEST",
+"measure": 156,
+"meter": "3/4",
+"chord": "D",
+"groove": "lively"
+},
+{
+"section": "BRATISLAVA",
+"measure": 187,
+"meter": "3/4",
+"chord": "F",
+"groove": "night"
+},
+{
+"section": "BRATISLAVA",
+"measure": 188,
+"meter": "3/4",
+"chord": "F",
+"groove": "night"
+},
+{
+"section": "BRATISLAVA",
+"measure": 189,
+"meter": "3/4",
+"chord": "C",
+"groove": "night"
+},
+{
+"section": "BRATISLAVA",
+"measure": 190,
+"meter": "3/4",
+"chord": "C",
+"groove": "night"
+},
+{
+"section": "BRATISLAVA",
+"measure": 191,
+"meter": "3/4",
+"chord": "C",
+"groove": "night"
+},
+{
+"section": "BRATISLAVA",
+"measure": 192,
+"meter": "3/4",
+"chord": "C",
+"groove": "night"
+},
+{
+"section": "BRATISLAVA",
+"measure": 193,
+"meter": "3/4",
+"chord": "F",
+"groove": "night"
+},
+{
+"section": "BRATISLAVA",
+"measure": 194,
+"meter": "3/4",
+"chord": "F",
+"groove": "nightt"
+},
+{
+"section": "VIENA",
+"measure": 381,
+"meter": "3/4",
+"chord": "D",
+"groove": "viena"
+},
+{
+"section": "VIENA",
+"measure": 382,
+"meter": "3/4",
+"chord": "D",
+"groove": "vienat"
+},
+{
+"section": "VIENA",
+"measure": 383,
+"meter": "3/4",
+"chord": "D",
+"groove": "viena"
+},
+{
+"section": "VIENA",
+"measure": 384,
+"meter": "3/4",
+"chord": "D",
+"groove": "viena"
+},
+{
+"section": "VIENA",
+"measure": 385,
+"meter": "3/4",
+"chord": "D",
+"groove": "viena"
+},
+{
+"section": "VIENA",
+"measure": 386,
+"meter": "3/4",
+"chord": "Em",
+"groove": "viena"
+},
+{
+"section": "VIENA",
+"measure": 387,
+"meter": "3/4",
+"chord": "Em",
+"groove": "viena"
+},
+{
+"section": "VIENA",
+"measure": 388,
+"meter": "3/4",
+"chord": "Em",
+"groove": "viena"
+},
+{
+"section": "VIENA",
+"measure": 389,
+"meter": "3/4",
+"chord": "Em",
+"groove": "viena"
+},
+{
+"section": "VIENA",
+"measure": 390,
+"meter": "3/4",
+"chord": "A",
+"groove": "climax"
+},
+{
+"section": "VIENA",
+"measure": 391,
+"meter": "3/4",
+"chord": "A",
+"groove": "climax"
+},
+{
+"section": "VIENA",
+"measure": 392,
+"meter": "3/4",
+"chord": "D",
+"groove": "crash"
+},
+{
+"section": "VIENA",
+"measure": 393,
+"meter": "3/4",
+"chord": "D",
+"groove": "climax"
+},
+{
+"section": "VIENA",
+"measure": 394,
+"meter": "3/4",
+"chord": "Em",
+"groove": "climax"
+},
+{
+"section": "VIENA",
+"measure": 395,
+"meter": "3/4",
+"chord": "A",
+"groove": "climax"
+},
+{
+"section": "VIENA",
+"measure": 396,
+"meter": "3/4",
+"chord": "A",
+"groove": "rest"
+},
+{
+"section": "MANANTIAL",
+"measure": 430,
+"meter": "3/4",
+"chord": "D",
+"groove": "spring"
+},
+{
+"section": "MANANTIAL",
+"measure": 431,
+"meter": "3/4",
+"chord": "D",
+"groove": "spring"
+},
+{
+"section": "MANANTIAL",
+"measure": 432,
+"meter": "3/4",
+"chord": "D",
+"groove": "spring"
+},
+{
+"section": "MANANTIAL",
+"measure": 433,
+"meter": "3/4",
+"chord": "D",
+"groove": "spring"
+},
+{
+"section": "MANANTIAL",
+"measure": 434,
+"meter": "3/4",
+"chord": "D",
+"groove": "spring"
+},
+{
+"section": "MANANTIAL",
+"measure": 435,
+"meter": "3/4",
+"chord": "D",
+"groove": "spring"
+},
+{
+"section": "MANANTIAL",
+"measure": 436,
+"meter": "3/4",
+"chord": "D",
+"groove": "fin"
+}
+]

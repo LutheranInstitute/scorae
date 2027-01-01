@@ -17,7 +17,9 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Python dependencies
         run: pip install -r requirements.txt
-      - name: Orbit Score conformance tests (13/13)
+      - name: scoræ sampler tests (SFZ player, synthetic samples only)
+        run: python3 scorae/sampler.py --test
+      - name: Orbit Score conformance tests (0.1 + 0.2-draft)
         run: python3 orbit/orbit.py --test
       - name: Orbit → MIDI tests
         run: |
@@ -29,6 +31,11 @@ jobs:
           python3 orbit/orbit_midi.py tracks/sixteen-dots/sixteen-dots.orbit out/sixteen-dots.mid
           python3 -c "import sys; sys.path.insert(0,'orbit'); import orbit; s=orbit.parse(open('tracks/sixteen-dots/sixteen-dots.orbit',encoding='utf-8').read()); assert len(s['bars'])==36 and s['tempo']==128, s['tempo']; print('sixteen-dots OK', len(s['bars']), 'bars')"
           cmp out/sixteen-dots.mid tracks/sixteen-dots/sixteen-dots.mid && echo "MIDI matches the committed file"
+      - name: El Danubio azul · parse the 0.2-draft .orbit (no render in CI; samples are never committed)
+        run: |
+          python3 orbit/orbit_midi.py tracks/danubio-azul/danubio.orbit out/danubio-accomp.mid
+          python3 -c "import sys, json; sys.path.insert(0,'orbit'); import orbit; s=orbit.parse(open('tracks/danubio-azul/danubio.orbit',encoding='utf-8').read()); p=json.load(open('tracks/danubio-azul/plan.json')); m=sorted(set(b['meter'] for b in s['bars'])); assert s['version']=='0.2-draft' and len(s['bars'])==62==len(p) and m==['3/4','6/8'], (len(s['bars']), m); assert abs(s['length']-70.714)<0.01, s['length']; print('danubio OK', len(s['bars']), 'bars', m, round(s['length'],3), 's')"
+          test -z "$(git ls-files '*.wav' '*.mxl' '*.musicxml' 'tracks/danubio-azul/samples/*.sfz')" && echo "no samples or MusicXML committed"
       - name: Quick render of alloy.orbit (proves the rack imports)
         run: |
           python3 orbit/orbit.py orbit/alloy.orbit out/alloy-orbit.mp3

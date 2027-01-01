@@ -1,0 +1,306 @@
+CelloEnsPizz.sfz	5637
+CelloEnsSusVib.sfz	2933
+ContrabassPizz.sfz	4696
+FHornSus.sfz	3250
+Glockenspiel.sfz	790
+Harp.sfz	2475
+Timpani.sfz	3415
+ViolinEnsPizz.sfz	5069
+ViolinEnsSusVib.sfz	2538
+ViolinEnsTrem.sfz	2387
+Brass/F Horn/sus/MOHorn_sus_A#1_v1_1.wav	2417592
+Brass/F Horn/sus/MOHorn_sus_A#1_v2_1.wav	2740036
+Brass/F Horn/sus/MOHorn_sus_A#1_v3_1.wav	1829064
+Brass/F Horn/sus/MOHorn_sus_A0_v1_1.wav	947196
+Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav	2672192
+Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav	2542000
+Brass/F Horn/sus/MOHorn_sus_A2_v3_1.wav	1305440
+Brass/F Horn/sus/MOHorn_sus_C1_v1_1.wav	1093856
+Brass/F Horn/sus/MOHorn_sus_C1_v2_1.wav	807756
+Brass/F Horn/sus/MOHorn_sus_C1_v3_1.wav	704216
+Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav	2519448
+Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav	2240888
+Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav	2114316
+Brass/F Horn/sus/MOHorn_sus_C3_v4_1.wav	1761688
+Brass/F Horn/sus/MOHorn_sus_D#1_v1_1.wav	1425196
+Brass/F Horn/sus/MOHorn_sus_D#1_v2_1.wav	970468
+Brass/F Horn/sus/MOHorn_sus_D#1_v3_1.wav	927292
+Brass/F Horn/sus/MOHorn_sus_D2_v1_1.wav	2500360
+Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav	2583372
+Brass/F Horn/sus/MOHorn_sus_D2_v3_1.wav	1746204
+Brass/F Horn/sus/MOHorn_sus_D2_v4_1.wav	1166236
+Brass/F Horn/sus/MOHorn_sus_D4_v1_1.wav	1445100
+Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav	2163124
+Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav	2558276
+Brass/F Horn/sus/MOHorn_sus_F2_v3_1.wav	1692688
+Brass/F Horn/sus/MOHorn_sus_F4_v1_1.wav	1477536
+Brass/F Horn/sus/MOHorn_sus_G1_v1_1.wav	2038728
+Brass/F Horn/sus/MOHorn_sus_G1_v2_1.wav	1300556
+Brass/F Horn/sus/MOHorn_sus_G1_v3_1.wav	941656
+Percussion/Glock/glock_medium_C5.wav	1271310
+Percussion/Glock/glock_medium_C6.wav	1271310
+Percussion/Glock/glock_medium_C7.wav	492418
+Percussion/Glock/glock_medium_G4.wav	1271310
+Percussion/Glock/glock_medium_G5.wav	1226714
+Percussion/Glock/glock_medium_G6.wav	843122
+Percussion/Timpani/Timpani1_Hit_v1_rr1_Sum.wav	559976
+Percussion/Timpani/Timpani1_Hit_v1_rr2_Sum.wav	542456
+Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav	1602676
+Percussion/Timpani/Timpani1_Hit_v3_rr2_Sum.wav	2026620
+Percussion/Timpani/Timpani2_Hit_v1_rr1_Sum.wav	1150296
+Percussion/Timpani/Timpani2_Hit_v1_rr2_Sum.wav	1325164
+Percussion/Timpani/Timpani2_Hit_v3_rr1_Sum.wav	1895164
+Percussion/Timpani/Timpani2_Hit_v3_rr2_Sum.wav	1816436
+Percussion/Timpani/Timpani2_Hit_v4_rr1_Sum.wav	1638140
+Percussion/Timpani/Timpani2_Hit_v4_rr2_Sum.wav	1805072
+Percussion/Timpani/Timpani3_Hit_v1_rr1_Sum.wav	929172
+Percussion/Timpani/Timpani3_Hit_v1_rr2_Sum.wav	1434376
+Percussion/Timpani/Timpani3_Hit_v3_rr1_Sum.wav	1608252
+Percussion/Timpani/Timpani3_Hit_v3_rr2_Sum.wav	1474164
+Percussion/Timpani/Timpani3_Hit_v4_rr1_Sum.wav	1813928
+Percussion/Timpani/Timpani3_Hit_v4_rr2_Sum.wav	1844480
+Percussion/Timpani/Timpani4_Hit_v1_rr1_Sum.wav	1183312
+Percussion/Timpani/Timpani4_Hit_v1_rr2_Sum.wav	751128
+Percussion/Timpani/Timpani4_Hit_v3_rr1_Sum.wav	1012976
+Percussion/Timpani/Timpani4_Hit_v3_rr2_Sum.wav	1278328
+Percussion/Timpani/Timpani4_Hit_v4_rr1_Sum.wav	1599356
+Percussion/Timpani/Timpani4_Hit_v4_rr2_Sum.wav	1765536
+Percussion/Timpani/Timpani5_Hit_v1_rr1_Sum.wav	327568
+Percussion/Timpani/Timpani5_Hit_v1_rr2_Sum.wav	262192
+Percussion/Timpani/Timpani5_Hit_v3_rr1_Sum.wav	1036528
+Percussion/Timpani/Timpani5_Hit_v3_rr2_Sum.wav	986304
+Percussion/Timpani/Timpani5_Hit_v4_rr1_Sum.wav	1213880
+Percussion/Timpani/Timpani5_Hit_v4_rr2_Sum.wav	1141072
+Percussion/cymbal-crash1_ff_rr1.wav	1772758
+Percussion/cymbal-crash1_ff_rr2.wav	2344542
+Percussion/cymbal-crash1_mf_rr1.wav	1495666
+Percussion/cymbal-crash1_mf_rr2.wav	1703922
+Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav	763418
+Strings/Cello Section/pizzT/pizzT_A2_v1_RR2.wav	714926
+Strings/Cello Section/pizzT/pizzT_A2_v2_RR1.wav	748484
+Strings/Cello Section/pizzT/pizzT_A2_v2_RR2.wav	757718
+Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav	890366
+Strings/Cello Section/pizzT/pizzT_B1_v1_RR2.wav	1005728
+Strings/Cello Section/pizzT/pizzT_B1_v2_RR1.wav	1058144
+Strings/Cello Section/pizzT/pizzT_B1_v2_RR2.wav	851390
+Strings/Cello Section/pizzT/pizzT_B3_v1_RR1.wav	637034
+Strings/Cello Section/pizzT/pizzT_B3_v1_RR2.wav	462368
+Strings/Cello Section/pizzT/pizzT_B3_v2_RR1.wav	528038
+Strings/Cello Section/pizzT/pizzT_B3_v2_RR2.wav	498176
+Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav	829634
+Strings/Cello Section/pizzT/pizzT_C1_v1_RR2.wav	858296
+Strings/Cello Section/pizzT/pizzT_C1_v2_RR1.wav	981176
+Strings/Cello Section/pizzT/pizzT_C1_v2_RR2.wav	886544
+Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav	704396
+Strings/Cello Section/pizzT/pizzT_C3_v1_RR2.wav	668192
+Strings/Cello Section/pizzT/pizzT_C3_v2_RR1.wav	762122
+Strings/Cello Section/pizzT/pizzT_C3_v2_RR2.wav	717008
+Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav	723014
+Strings/Cello Section/pizzT/pizzT_D2_v1_RR2.wav	769676
+Strings/Cello Section/pizzT/pizzT_D2_v2_RR1.wav	770222
+Strings/Cello Section/pizzT/pizzT_D2_v2_RR2.wav	686930
+Strings/Cello Section/pizzT/pizzT_D4_v1_RR1.wav	246806
+Strings/Cello Section/pizzT/pizzT_D4_v1_RR2.wav	443942
+Strings/Cello Section/pizzT/pizzT_D4_v2_RR1.wav	345608
+Strings/Cello Section/pizzT/pizzT_D4_v2_RR2.wav	264272
+Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav	842720
+Strings/Cello Section/pizzT/pizzT_E1_v1_RR2.wav	688292
+Strings/Cello Section/pizzT/pizzT_E1_v2_RR1.wav	826130
+Strings/Cello Section/pizzT/pizzT_E1_v2_RR2.wav	1005260
+Strings/Cello Section/pizzT/pizzT_E3_v1_RR1.wav	512792
+Strings/Cello Section/pizzT/pizzT_E3_v1_RR2.wav	550814
+Strings/Cello Section/pizzT/pizzT_E3_v2_RR1.wav	613436
+Strings/Cello Section/pizzT/pizzT_E3_v2_RR2.wav	642656
+Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav	662600
+Strings/Cello Section/pizzT/pizzT_F2_v1_RR2.wav	446198
+Strings/Cello Section/pizzT/pizzT_F2_v2_RR1.wav	479312
+Strings/Cello Section/pizzT/pizzT_F2_v2_RR2.wav	537716
+Strings/Cello Section/pizzT/pizzT_F4_v1_RR1.wav	231038
+Strings/Cello Section/pizzT/pizzT_F4_v1_RR2.wav	241640
+Strings/Cello Section/pizzT/pizzT_F4_v2_RR1.wav	267632
+Strings/Cello Section/pizzT/pizzT_F4_v2_RR2.wav	346466
+Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav	852008
+Strings/Cello Section/pizzT/pizzT_G1_v1_RR2.wav	718130
+Strings/Cello Section/pizzT/pizzT_G1_v2_RR1.wav	884180
+Strings/Cello Section/pizzT/pizzT_G1_v2_RR2.wav	977798
+Strings/Cello Section/pizzT/pizzT_G3_v1_RR1.wav	746396
+Strings/Cello Section/pizzT/pizzT_G3_v1_RR2.wav	719588
+Strings/Cello Section/pizzT/pizzT_G3_v2_RR1.wav	720596
+Strings/Cello Section/pizzT/pizzT_G3_v2_RR2.wav	762104
+Strings/Cello Section/susvib/susvib_A2_v1_1.wav	2336738
+Strings/Cello Section/susvib/susvib_A2_v3_1.wav	3082676
+Strings/Cello Section/susvib/susvib_B1_v1_1.wav	2372492
+Strings/Cello Section/susvib/susvib_B1_v3_1.wav	3372962
+Strings/Cello Section/susvib/susvib_B3_v1_1.wav	1690082
+Strings/Cello Section/susvib/susvib_B3_v3_1.wav	2865086
+Strings/Cello Section/susvib/susvib_C1_v1_1.wav	2347376
+Strings/Cello Section/susvib/susvib_C1_v3_1.wav	3335948
+Strings/Cello Section/susvib/susvib_C3_v1_1.wav	2444174
+Strings/Cello Section/susvib/susvib_C3_v3_1.wav	3019394
+Strings/Cello Section/susvib/susvib_D2_v1_1.wav	2550956
+Strings/Cello Section/susvib/susvib_D2_v3_1.wav	3291368
+Strings/Cello Section/susvib/susvib_D4_v1_1.wav	2153228
+Strings/Cello Section/susvib/susvib_D4_v3_1.wav	2801210
+Strings/Cello Section/susvib/susvib_E1_v1_1.wav	2468348
+Strings/Cello Section/susvib/susvib_E1_v1_2.wav	2439512
+Strings/Cello Section/susvib/susvib_E1_v3_1.wav	3080426
+Strings/Cello Section/susvib/susvib_E3_v1_1.wav	2456672
+Strings/Cello Section/susvib/susvib_E3_v3_1.wav	3278270
+Strings/Cello Section/susvib/susvib_F2_v1_1.wav	2186012
+Strings/Cello Section/susvib/susvib_F2_v3_1.wav	3062696
+Strings/Cello Section/susvib/susvib_F4_v1_1.wav	1922948
+Strings/Cello Section/susvib/susvib_F4_v3_1.wav	2726342
+Strings/Cello Section/susvib/susvib_G1_v1_1.wav	2161700
+Strings/Cello Section/susvib/susvib_G1_v3_1.wav	3370496
+Strings/Cello Section/susvib/susvib_G3_v1_1.wav	2431598
+Strings/Cello Section/susvib/susvib_G3_v3_1.wav	3335768
+Strings/Harp/KSHarp_A2_mf.wav	2007670
+Strings/Harp/KSHarp_A4_mf.wav	2143618
+Strings/Harp/KSHarp_A6_mf.wav	636870
+Strings/Harp/KSHarp_B1_mf.wav	2284022
+Strings/Harp/KSHarp_B3_mf.wav	1981130
+Strings/Harp/KSHarp_B5_mf.wav	779058
+Strings/Harp/KSHarp_B6_mf.wav	483966
+Strings/Harp/KSHarp_C3_mf.wav	1586172
+Strings/Harp/KSHarp_C5_mf.wav	1237142
+Strings/Harp/KSHarp_D2_mf.wav	1741118
+Strings/Harp/KSHarp_D4_mf.wav	1921690
+Strings/Harp/KSHarp_D6_mf.wav	687750
+Strings/Harp/KSHarp_D7_f.wav	396134
+Strings/Harp/KSHarp_E1_f.wav	4001190
+Strings/Harp/KSHarp_E3_mf.wav	2461138
+Strings/Harp/KSHarp_E5_mf.wav	1171586
+Strings/Harp/KSHarp_F2_mf.wav	3086590
+Strings/Harp/KSHarp_F4_mf.wav	1913498
+Strings/Harp/KSHarp_F6_mf.wav	413126
+Strings/Harp/KSHarp_F7_f.wav	332482
+Strings/Harp/KSHarp_G1_mp.wav	1189890
+Strings/Harp/KSHarp_G3_mf.wav	1806874
+Strings/Harp/KSHarp_G5_mf.wav	1049778
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v1_rr1.wav	344328
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v1_rr2.wav	326372
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v3_rr1.wav	417360
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v3_rr2.wav	458396
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav	623260
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr2.wav	485472
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr1.wav	417472
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr2.wav	332204
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr1.wav	513824
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr2.wav	498308
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav	270720
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr2.wav	405984
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav	400396
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav	384920
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav	856252
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr2.wav	1062672
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr1.wav	423964
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr2.wav	412812
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr1.wav	901744
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr2.wav	908620
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav	294356
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr2.wav	315292
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav	518876
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr2.wav	445256
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr1.wav	438040
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr2.wav	595380
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v1_rr1.wav	256360
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v1_rr2.wav	297240
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v3_rr1.wav	828940
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v3_rr2.wav	910664
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr1.wav	868632
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr2.wav	1036836
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr1.wav	601752
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr2.wav	537212
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#2_v1_rr1.wav	376048
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#2_v1_rr2.wav	273224
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr1.wav	169640
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr2.wav	240624
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav	636880
+Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr2.wav	713924
+Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr1.wav	220926
+Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr2.wav	247290
+Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr1.wav	187354
+Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr2.wav	315758
+Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav	163490
+Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr2.wav	180382
+Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr1.wav	194010
+Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr2.wav	205482
+Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav	124886
+Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr2.wav	116098
+Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr1.wav	180134
+Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr2.wav	292378
+Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav	88054
+Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr2.wav	92066
+Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr1.wav	106362
+Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr2.wav	126302
+Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav	105914
+Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr2.wav	122922
+Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr1.wav	184590
+Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr2.wav	197238
+Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav	280306
+Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr2.wav	375514
+Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr1.wav	391226
+Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr2.wav	410238
+Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav	122870
+Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr2.wav	77634
+Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr1.wav	113286
+Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr2.wav	125806
+Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav	109318
+Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr2.wav	150326
+Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr1.wav	146742
+Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr2.wav	167882
+Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav	197422
+Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr2.wav	135562
+Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr1.wav	157066
+Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr2.wav	176738
+Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav	409242
+Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr2.wav	459646
+Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr1.wav	532010
+Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr2.wav	437694
+Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav	148766
+Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr2.wav	82618
+Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr1.wav	184102
+Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr2.wav	170178
+Strings/Violin Section/Trem/VlnEns_Trem_A2_v1.wav	2002132
+Strings/Violin Section/Trem/VlnEns_Trem_A2_v2.wav	1543864
+Strings/Violin Section/Trem/VlnEns_Trem_A3_v1.wav	1702732
+Strings/Violin Section/Trem/VlnEns_Trem_A3_v2.wav	1469244
+Strings/Violin Section/Trem/VlnEns_Trem_B2_v1.wav	1777112
+Strings/Violin Section/Trem/VlnEns_Trem_B2_v2.wav	1682428
+Strings/Violin Section/Trem/VlnEns_Trem_B4_v1.wav	1661532
+Strings/Violin Section/Trem/VlnEns_Trem_B4_v2.wav	1334516
+Strings/Violin Section/Trem/VlnEns_Trem_C4_v1.wav	1633776
+Strings/Violin Section/Trem/VlnEns_Trem_C4_v2.wav	1432052
+Strings/Violin Section/Trem/VlnEns_Trem_D3_v1.wav	2316212
+Strings/Violin Section/Trem/VlnEns_Trem_D3_v2.wav	1802456
+Strings/Violin Section/Trem/VlnEns_Trem_D5_v1.wav	1404632
+Strings/Violin Section/Trem/VlnEns_Trem_D5_v2.wav	1650800
+Strings/Violin Section/Trem/VlnEns_Trem_E4_v1.wav	1555896
+Strings/Violin Section/Trem/VlnEns_Trem_E4_v2.wav	1400056
+Strings/Violin Section/Trem/VlnEns_Trem_F#3_v1.wav	1829444
+Strings/Violin Section/Trem/VlnEns_Trem_G2_v1.wav	1937288
+Strings/Violin Section/Trem/VlnEns_Trem_G2_v2.wav	1850860
+Strings/Violin Section/Trem/VlnEns_Trem_G4_v1.wav	1717532
+Strings/Violin Section/Trem/VlnEns_Trem_G4_v2.wav	1487868
+Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav	1979216
+Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav	2231504
+Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav	1890316
+Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav	1671704
+Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav	2314360
+Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav	2373380
+Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav	2056964
+Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav	1923744
+Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav	2063320
+Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav	2017512
+Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav	2061808
+Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav	2457908
+Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav	2116352
+Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav	1976276
+Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav	2315540
+Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav	1702620
+Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav	1585612
+Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav	1720800
+Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav	2341712
+Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav	2681324
+Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav	2330236
+Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav	2150136

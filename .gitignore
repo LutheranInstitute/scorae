@@ -5,3 +5,9 @@ __pycache__/
 # Strauss's notes are read from the Noctave edition, which you download yourself (see danube/mx.py); never commit it.
 *.mxl
 *.musicxml
+# VSCO 2 CE samples are fetched by tracks/danubio-azul/samples/fetch.sh (CC0, pinned commit); never commit them.
+tracks/danubio-azul/samples/*.sfz
+tracks/danubio-azul/samples/Brass/
+tracks/danubio-azul/samples/Strings/
+tracks/danubio-azul/samples/Percussion/
+*.part

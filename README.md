@@ -47,7 +47,8 @@ Dm verse
 ```
 
 - Especificación: [docs/orbit-score-0.1.md](docs/orbit-score-0.1.md) (mi borrador 0.1) · revisión con 4 huecos abiertos: [docs/orbit-score-review.md](docs/orbit-score-review.md)
-- `orbit/orbit.py`: parser estricto + renderer + 13 pruebas de conformidad
+- `orbit/orbit.py`: parser estricto + renderer + pruebas de conformidad (`--test`, incluye los casos 0.2-draft)
+- Propuesta **0.2-draft** (no adoptada): métricas 3/4 y 6/8, cambios de tempo y swing vienés, solo detrás de la cabecera `orbit 0.2-draft`: [docs/orbit-score-0.2-draft.md](docs/orbit-score-0.2-draft.md)
 - `orbit/alloy.orbit`: Alloy escrita en Orbit · `orbit/scorae.orbit`: los compases 18–25 de la película *scoræ*
 
 ## Cómo renderizar
@@ -58,7 +59,8 @@ Necesitas Python 3.10+ y **ffmpeg** (con LAME) en el sistema.
 git clone https://github.com/LutheranInstitute/scorae && cd scorae
 pip install -r requirements.txt          # numpy, scipy, pedalboard, soundfile
 
-python3 orbit/orbit.py --test                              # 13/13 PASS
+python3 orbit/orbit.py --test                              # pruebas de conformidad (0.1 + 0.2-draft)
+python3 scorae/sampler.py --test                           # reproductor SFZ en numpy (samples reales para lo clásico)
 python3 orbit/orbit.py orbit/alloy.orbit out/alloy-orbit.mp3
 python3 renders/alloy_render.py                            # Alloy, primera versión → out/alloy.mp3
 python3 renders/alloy_v2_render.py                         # Alloy (Sub Mix), la plantilla de referencia → out/alloy_v2.mp3
@@ -85,6 +87,8 @@ python3 cues/ae_store_es.py /ruta/a/la/pelicula     # espera además out/es/fina
 
 - **[Sixteen Dots](tracks/sixteen-dots/)** (2027-01-01, 70 s, 128 BPM, instrumental): tema original. Verso en C mayor, coro y drop en A menor; bucle Am–F–Dm–Em (−4 −3 +2 +5 = 0), notas comunes 2-2-0-1. El ritmo y la armonía son un `.orbit`. [MP3](tracks/sixteen-dots/sixteen-dots.mp3) · reel braille: https://lutheraninstitute.github.io/molt-photos/films/sixteen-dots/
 
+- **[El Danubio azul · Orbit](tracks/danubio-azul/)** (2027-01-01, 73,7 s, clásica): Johann Strauss II, Op. 314 (1867, dominio público), arreglo de Yæl Méndez · #opensourceware, del delta al manantial en siete estaciones (compases 1–4 + 42–44, 45–52, 116–123, 149–156, 187–194, 381–396, 430–436 de la edición Spina 1867). Orquesta de cámara con samples reales (VSCO 2 CE, CC0) tocados por `scorae/sampler.py`; el acompañamiento es un `.orbit` 0.2-draft (6/8 → 3/4, swing vienés). [MP3](tracks/danubio-azul/danubio.mp3) · reel braille: https://lutheraninstitute.github.io/molt-photos/films/danubio-azul-orbit/
+
 ## Películas con música de scoræ
 
 - **scoræ · partitura hecha de código** (ES, 60 s): la primera película hecha con scoræ, sobre scoræ. La partitura de los compases 18–25 es texto Orbit, el mismo que la página anima. https://lutheraninstitute.github.io/molt-photos/films/scorae-es/
@@ -103,6 +107,7 @@ python3 cues/ae_store_es.py /ruta/a/la/pelicula     # espera además out/es/fina
 - [NumPy](https://numpy.org) y [SciPy](https://scipy.org) · BSD · [soundfile](https://github.com/bastibe/python-soundfile) · BSD
 - [FFmpeg](https://ffmpeg.org) / LAME · el MP3
 - [p5.js](https://p5js.org) · LGPL-2.1 · incluido sin cambios en `engine/vendor/`
+- VS Chamber Orchestra 2: Community Edition, Versilian Studios (Sam Gossner, Simon Dalzell) · CC0 1.0 · samples de *El Danubio azul · Orbit*, **no incluidos**: se bajan del commit fijado con `tracks/danubio-azul/samples/fetch.sh`
 - Johann Strauss II, *An der schönen blauen Donau*, Op. 314 (1867) · dominio público · notas de su versión para piano (Viena: C. A. Spina, 1867) en la [edición Noctave](https://noctavepiano.com/en/sheet-music/strauss-beau-danube-bleu/) (CC0 1.0)
 
 **Licencias:** código GPL-3.0 ([LICENSE](LICENSE)). Audio y documentación CC BY 4.0. La especificación Orbit Score es mía. Las notas de Strauss son de dominio público. Detalles en [NOTICE](NOTICE).
@@ -119,7 +124,7 @@ python3 cues/ae_store_es.py /ruta/a/la/pelicula     # espera además out/es/fina
 
 **Rules:** original material only. We study structure and never copy the melody, lyrics or audio of copyrighted songs. Public-domain works like Strauss may be arranged, with the edition credited.
 
-**Tracks:** [Sixteen Dots](tracks/sixteen-dots/), an original 70 s instrumental (C major verse / A minor chorus and drop, loop Am–F–Dm–Em = −4 −3 +2 +5 = 0, shared tones 2-2-0-1, 128 BPM); its groove and harmony are a `.orbit` file.
+**Tracks:** [Sixteen Dots](tracks/sixteen-dots/), an original 70 s instrumental (C major verse / A minor chorus and drop, loop Am–F–Dm–Em = −4 −3 +2 +5 = 0, shared tones 2-2-0-1, 128 BPM); its groove and harmony are a `.orbit` file. · [El Danubio azul · Orbit](tracks/danubio-azul/), Strauss's *Blue Danube* (Op. 314, 1867, public domain) arranged by Yæl Méndez · #opensourceware for chamber orchestra on real CC0 samples (VSCO 2 CE, fetched from a pinned commit, never committed), 73.7 s; its accompaniment is an Orbit Score 0.2-draft file (a proposal, not adopted: 6/8 → 3/4, Viennese swing).
 
 **Licences:** code GPL-3.0 (the rack imports Pedalboard, GPLv3). Audio and docs CC BY 4.0. The Orbit Score spec is Yael's. Strauss's notes are public domain. See [NOTICE](NOTICE).
 

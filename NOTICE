@@ -23,11 +23,23 @@ STRAUSS
   The .mxl / MusicXML file itself is not included. The arrangement and the sound in upstream-30.mp3 are
   scoræ's (CC BY 4.0).
 
+EL DANUBIO AZUL · ORBIT (tracks/danubio-azul/)
+  Strauss's notes (public domain, same edition as above) arranged by Yæl Méndez · #opensourceware.
+  The arrangement, danubio.orbit, danubio.mid and danubio.mp3 are CC BY 4.0; the scripts are GPL-3.0.
+  docs/orbit-score-0.2-draft.md is a proposal written by Hark, not adopted; Orbit Score 0.1 is unchanged.
+
+SAMPLES (NOT INCLUDED)
+  danubio.mp3 was rendered with VS Chamber Orchestra 2: Community Edition, Versilian Studios
+  (Sam Gossner, Simon Dalzell), CC0 1.0, https://github.com/sgossner/VSCO-2-CE (branch SFZ, commit
+  6dd651d55dde97fd4028699be9d4481f26917891). No sample is in this repo: tracks/danubio-azul/samples/files.txt
+  lists them and fetch.sh downloads them from that commit.
+
 THIRD-PARTY SOFTWARE
   - Pedalboard (Spotify) · GPL-3.0 · https://github.com/spotify/pedalboard  (pip dependency, not vendored)
   - NumPy · BSD-3-Clause · https://numpy.org   (pip dependency, not vendored)
   - SciPy · BSD-3-Clause · https://scipy.org   (pip dependency, not vendored)
   - soundfile · BSD-3-Clause · https://github.com/bastibe/python-soundfile  (pip dependency, not vendored)
+  - midiutil · MIT · pyloudnorm · MIT · Pillow · MIT-CMU  (pip dependencies, not vendored)
   - FFmpeg / LAME · LGPL/GPL · https://ffmpeg.org  (system dependency, not vendored)
   - p5.js 1.11.3 · LGPL-2.1 · © the Processing Foundation and p5.js contributors · https://p5js.org
     Vendored unmodified in engine/vendor/p5.min.js; its licence is engine/vendor/p5.LICENSE.txt.
