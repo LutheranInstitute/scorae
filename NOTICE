@@ -1,0 +1,36 @@
+scoræ · partitura hecha de código original
+Copyright (C) 2027 Yæl Méndez · #opensourceware · Lutheran Institute
+
+CODE
+  All code in this repository (*.py, *.js, *.html, the CI workflow) is licensed under the GNU General Public
+  License version 3 (GPL-3.0-only), see LICENSE, because the rack imports Spotify's Pedalboard (GPLv3).
+
+AUDIO AND DOCUMENTATION
+  audio/ (and any audio the scripts render), the README, docs/orbit-score-review.md and this repo's other prose
+  are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+  https://creativecommons.org/licenses/by/4.0/
+  Credit: «Yæl Méndez · scoræ · #opensourceware · Lutheran Institute».
+
+ORBIT SCORE 0.1 SPECIFICATION
+  docs/orbit-score-0.1.md is Yæl Méndez's own draft specification (⚜️ Draft, 1 January 2027), included
+  unchanged. The specification is hers; the Python parser/renderer in orbit/ is code under GPL-3.0.
+
+STRAUSS
+  The notes in danube/measures.json and in audio/upstream-30.mp3 are Johann Strauss II's, from
+  «An der schönen blauen Donau», Op. 314 (1867), which is in the public domain. They were read from
+  his own piano version (Vienna: C. A. Spina, 1867, plate C.S. 19,216) as transcribed in the Noctave edition
+  (CC0 1.0): https://noctavepiano.com/en/sheet-music/strauss-beau-danube-bleu/
+  The .mxl / MusicXML file itself is not included. The arrangement and the sound in upstream-30.mp3 are
+  scoræ's (CC BY 4.0).
+
+THIRD-PARTY SOFTWARE
+  - Pedalboard (Spotify) · GPL-3.0 · https://github.com/spotify/pedalboard  (pip dependency, not vendored)
+  - NumPy · BSD-3-Clause · https://numpy.org   (pip dependency, not vendored)
+  - SciPy · BSD-3-Clause · https://scipy.org   (pip dependency, not vendored)
+  - soundfile · BSD-3-Clause · https://github.com/bastibe/python-soundfile  (pip dependency, not vendored)
+  - FFmpeg / LAME · LGPL/GPL · https://ffmpeg.org  (system dependency, not vendored)
+  - p5.js 1.11.3 · LGPL-2.1 · © the Processing Foundation and p5.js contributors · https://p5js.org
+    Vendored unmodified in engine/vendor/p5.min.js; its licence is engine/vendor/p5.LICENSE.txt.
+
+Evidence ≠ Authority: supervision informs, the human decides.
+Yæl Méndez · #opensourceware · Lutheran Institute

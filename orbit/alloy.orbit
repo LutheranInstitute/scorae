@@ -1,0 +1,46 @@
+orbit 0.1
+// Alloy in Orbit Score · demo for the Python renderer
+tempo 124
+offset 0.28
+groove intro = ⠘⠀⠈⠀⠈⠀⠈⠀⠈⠀⠈⠀⠈⠀⠈⠀
+groove verse = ⡍⠀⠌⡀⠏⠀⠌⠀⡍⠀⠌⡀⠏⠀⡌⠀
+groove build = ⡍⠌⠌⠌⡍⠌⠌⠌⡏⠎⠎⠎⡏⠎⠎⠎
+groove drop  = ⡕⠀⠤⡀⠇⠀⠤⠀⡅⠀⠴⡀⠇⠀⡤⠀
+groove dropx = ⡑⠀⠤⡀⠇⠀⠤⠀⡁⠀⢤⡀⠇⠀⡤⢀
+groove outro = ⡰⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+
+F  intro
+Em intro
+Dm intro
+Bb intro
+F  verse
+Em verse
+Dm verse
+Bb verse
+F  verse
+Em verse
+Dm verse
+Bb verse
+Gm verse
+Bb verse
+F  verse
+Dm verse
+Gm build
+Bb build
+F  build
+Dm build
+Gm drop
+Bb drop
+F  drop
+Dm drop
+Gm dropx
+Bb dropx
+F  dropx
+Dm dropx
+Gm dropx
+Bb dropx
+F  dropx
+Dm dropx
+Dm outro
+Bb outro
+F  outro

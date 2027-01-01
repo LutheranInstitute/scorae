@@ -1,0 +1,7 @@
+out/
+__pycache__/
+*.pyc
+*.wav
+# Strauss's notes are read from the Noctave edition, which you download yourself (see danube/mx.py); never commit it.
+*.mxl
+*.musicxml

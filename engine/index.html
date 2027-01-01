@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TITANIUM ENGINE · scoræ</title>
+<meta name="description" content="scoræ · Titanium Engine: código → música. Un reloj de 12 notas y un bucle cerrado que suma 0, en p5.js y Web Audio. Toca para empezar.">
+<style>
+  html, body { margin: 0; height: 100%; background: #0a0a0a; color-scheme: dark; overflow: hidden; }
+  canvas { display: block; touch-action: none; }
+  #credit { position: fixed; left: 0; right: 0; top: calc(env(safe-area-inset-top, 0px) + 4px); text-align: center;
+            font: 10px/1.35 ui-monospace, monospace; color: #6d6552; pointer-events: none; }
+  #credit a { color: #a08a52; pointer-events: auto; }
+  noscript p { color: #e6be5a; font: 16px/1.5 ui-monospace, monospace; text-align: center; padding: 40vh 8vw 0; margin: 0; }
+</style>
+<!-- p5.js 1.11.3 vendored locally (LGPL-2.1, © the Processing Foundation and p5.js contributors), see vendor/p5.LICENSE.txt. No CDN. -->
+<script src="vendor/p5.min.js"></script>
+<script src="titanium-engine.js"></script>
+</head>
+<body>
+<noscript><p>TITANIUM ENGINE necesita JavaScript (p5.js + Web Audio).<br>Lee el código: titanium-engine.js</p></noscript>
+<div id="credit">scoræ · <a href="titanium-engine.js">código</a> · <a href="https://github.com/LutheranInstitute/scorae">repo</a> · p5.js <a href="vendor/p5.LICENSE.txt">LGPL-2.1</a> · Yæl Méndez · #opensourceware · Lutheran Institute</div>
+</body>
+</html>
