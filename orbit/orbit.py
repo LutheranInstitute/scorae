@@ -2,11 +2,15 @@
 One braille cell = one 16th note; each bit = one voice. Spec: Orbit Score 0.1 (⚜️ draft, 2027-01-01).
 Also reads the PROPOSAL "orbit 0.2-draft" (docs/orbit-score-0.2-draft.md: meter 3/4 = 12-cell bars,
 swing viennese). 0.2-draft features are only accepted behind that header; 0.1 files parse exactly as before.
-    python3 orbit.py score.orbit out.mp3      render
-    python3 orbit.py --test                   conformance tests
+    python3 orbit/orbit.py score.orbit out.mp3      render (writes out.wav next to it too)
+    python3 orbit/orbit.py --test                   conformance tests (0.1 + 0.2-draft)
+Part of scoræ · SPDX-License-Identifier: GPL-3.0-only · Yæl Méndez · #opensourceware · Lutheran Institute
 """
-import re, sys, subprocess
+import re, sys, subprocess, os
+from pathlib import Path
 import numpy as np
+
+ROOT = Path(__file__).resolve().parents[1]          # the repo root (holds the scorae/ package)
 
 VOICES = ['kick', 'snare', 'hat', 'guitar', 'bell', 'stab', 'bass', 'anvil']   # bit 0x01 … 0x80
 CELLS = re.compile(r'^[\u2800-\u28FF]{16}$')
@@ -125,8 +129,8 @@ def events(score):
     return out, step
 
 def render(score, path):
-    sys.path.insert(0, '/workspace/projects/8579438b-18ea-42ab-af49-90bedd444cdc')
-    from osw_score import Rack
+    sys.path.insert(0, str(ROOT))
+    from scorae.rack import Rack
     ev, step = events(score)
     length = score['offset'] + (score['length'] if score.get('version') else 16 * len(score['bars']) * step) + 2.5
     R = Rack(length, score['tempo'])
@@ -143,7 +147,8 @@ def render(score, path):
         elif v == 'anvil': anvil(R, t)
     mix = R.mixdown(reverb=0.3)
     fade = int(1.5 * R.sr); mix[-fade:] *= np.linspace(1, 0, fade)[:, None]
-    wav = path.rsplit('.', 1)[0] + '.wav'
+    wav = os.path.splitext(path)[0] + '.wav'
+    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     import soundfile as sf; sf.write(wav, mix.astype(np.float32), R.sr, subtype='PCM_16')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-codec:a', 'libmp3lame', '-b:a', '320k',
                     '-metadata', 'artist=Yæl Méndez · #opensourceware', path], check=True)
@@ -214,6 +219,8 @@ def _msg(f):
     except OrbitError as e: return str(e)
 
 if __name__ == '__main__':
-    if sys.argv[1:] == ['--test']: sys.exit(0 if test() else 1)
+    if sys.argv[1:] == ['--test']:
+        ok = test(); print('ALL PASS' if ok else 'FAILED'); sys.exit(0 if ok else 1)
+    if len(sys.argv) != 3: print(__doc__); sys.exit(2)
     sc = parse(open(sys.argv[1], encoding='utf-8').read())
     print('bars', len(sc['bars']), 'tempo', sc['tempo'], 'seconds', round(render(sc, sys.argv[2]), 2))
