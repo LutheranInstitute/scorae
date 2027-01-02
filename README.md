@@ -51,6 +51,15 @@ Dm verse
 - Propuesta **0.2-draft** (no adoptada): métricas 3/4 y 6/8, cambios de tempo y swing vienés, solo detrás de la cabecera `orbit 0.2-draft`: [docs/orbit-score-0.2-draft.md](docs/orbit-score-0.2-draft.md)
 - `orbit/alloy.orbit`: Alloy escrita en Orbit · `orbit/scorae.orbit`: los compases 18–25 de la película *scoræ*
 
+## Campo de coherencia · `coherence.py`
+
+Mide cuánta tensión armónica tiene cada compás de un `.orbit`, con el campo de coherencia de **Nathaniel A. Martin** (preprint en Zenodo, **no revisado por pares**, DOI [10.5281/zenodo.23626366](https://doi.org/10.5281/zenodo.23626366), CC BY 4.0). Implementación propia en numpy; el uso en 12-TET es nuestra extensión. Detalles y lo que muestra en cada pista: [docs/coherence.md](docs/coherence.md).
+
+```bash
+python3 coherence.py --test
+python3 coherence.py tension tracks/sixteen-dots/sixteen-dots.orbit --png curva.png
+```
+
 ## Cómo renderizar
 
 Necesitas Python 3.10+ y **ffmpeg** (con LAME) en el sistema.

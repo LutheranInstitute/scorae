@@ -1,0 +1,390 @@
+{
+ "tempo": 124.0,
+ "reference_major": 841.2,
+ "floor_cluster": 685.6,
+ "mean_tension": 0.366,
+ "sections": [
+  {
+   "section": "INTRO",
+   "first_bar": 1,
+   "bars": 4,
+   "mean_tension": 0.3224
+  },
+  {
+   "section": "VERSE",
+   "first_bar": 5,
+   "bars": 12,
+   "mean_tension": 0.3768
+  },
+  {
+   "section": "BUILD",
+   "first_bar": 17,
+   "bars": 4,
+   "mean_tension": 0.3756
+  },
+  {
+   "section": "DROP",
+   "first_bar": 21,
+   "bars": 12,
+   "mean_tension": 0.3756
+  },
+  {
+   "section": "OUTRO",
+   "first_bar": 33,
+   "bars": 3,
+   "mean_tension": 0.3297
+  }
+ ],
+ "bars": [
+  {
+   "bar": 1,
+   "chord": "F",
+   "section": "INTRO",
+   "groove": "intro",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 2,
+   "chord": "Em",
+   "section": "INTRO",
+   "groove": "intro",
+   "chord_coherence": 754.5,
+   "motion_coherence": 759.1,
+   "shared": 0,
+   "tension": 0.5419
+  },
+  {
+   "bar": 3,
+   "chord": "Dm",
+   "section": "INTRO",
+   "groove": "intro",
+   "chord_coherence": 754.5,
+   "motion_coherence": 763.9,
+   "shared": 0,
+   "tension": 0.5265
+  },
+  {
+   "bar": 4,
+   "chord": "Bb",
+   "section": "INTRO",
+   "groove": "intro",
+   "chord_coherence": 841.2,
+   "motion_coherence": 772.4,
+   "shared": 2,
+   "tension": 0.2211
+  },
+  {
+   "bar": 5,
+   "chord": "F",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 6,
+   "chord": "Em",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 754.5,
+   "motion_coherence": 759.1,
+   "shared": 0,
+   "tension": 0.5419
+  },
+  {
+   "bar": 7,
+   "chord": "Dm",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 754.5,
+   "motion_coherence": 763.9,
+   "shared": 0,
+   "tension": 0.5265
+  },
+  {
+   "bar": 8,
+   "chord": "Bb",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 841.2,
+   "motion_coherence": 772.4,
+   "shared": 2,
+   "tension": 0.2211
+  },
+  {
+   "bar": 9,
+   "chord": "F",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 10,
+   "chord": "Em",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 754.5,
+   "motion_coherence": 759.1,
+   "shared": 0,
+   "tension": 0.5419
+  },
+  {
+   "bar": 11,
+   "chord": "Dm",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 754.5,
+   "motion_coherence": 763.9,
+   "shared": 0,
+   "tension": 0.5265
+  },
+  {
+   "bar": 12,
+   "chord": "Bb",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 841.2,
+   "motion_coherence": 772.4,
+   "shared": 2,
+   "tension": 0.2211
+  },
+  {
+   "bar": 13,
+   "chord": "Gm",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 754.5,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.5292
+  },
+  {
+   "bar": 14,
+   "chord": "Bb",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 841.2,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.2508
+  },
+  {
+   "bar": 15,
+   "chord": "F",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 16,
+   "chord": "Dm",
+   "section": "VERSE",
+   "groove": "verse",
+   "chord_coherence": 754.5,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.5292
+  },
+  {
+   "bar": 17,
+   "chord": "Gm",
+   "section": "BUILD",
+   "groove": "build",
+   "chord_coherence": 754.5,
+   "motion_coherence": 768.7,
+   "shared": 1,
+   "tension": 0.5111
+  },
+  {
+   "bar": 18,
+   "chord": "Bb",
+   "section": "BUILD",
+   "groove": "build",
+   "chord_coherence": 841.2,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.2508
+  },
+  {
+   "bar": 19,
+   "chord": "F",
+   "section": "BUILD",
+   "groove": "build",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 20,
+   "chord": "Dm",
+   "section": "BUILD",
+   "groove": "build",
+   "chord_coherence": 754.5,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.5292
+  },
+  {
+   "bar": 21,
+   "chord": "Gm",
+   "section": "DROP",
+   "groove": "drop",
+   "chord_coherence": 754.5,
+   "motion_coherence": 768.7,
+   "shared": 1,
+   "tension": 0.5111
+  },
+  {
+   "bar": 22,
+   "chord": "Bb",
+   "section": "DROP",
+   "groove": "drop",
+   "chord_coherence": 841.2,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.2508
+  },
+  {
+   "bar": 23,
+   "chord": "F",
+   "section": "DROP",
+   "groove": "drop",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 24,
+   "chord": "Dm",
+   "section": "DROP",
+   "groove": "drop",
+   "chord_coherence": 754.5,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.5292
+  },
+  {
+   "bar": 25,
+   "chord": "Gm",
+   "section": "DROP",
+   "groove": "dropx",
+   "chord_coherence": 754.5,
+   "motion_coherence": 768.7,
+   "shared": 1,
+   "tension": 0.5111
+  },
+  {
+   "bar": 26,
+   "chord": "Bb",
+   "section": "DROP",
+   "groove": "dropx",
+   "chord_coherence": 841.2,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.2508
+  },
+  {
+   "bar": 27,
+   "chord": "F",
+   "section": "DROP",
+   "groove": "dropx",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 28,
+   "chord": "Dm",
+   "section": "DROP",
+   "groove": "dropx",
+   "chord_coherence": 754.5,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.5292
+  },
+  {
+   "bar": 29,
+   "chord": "Gm",
+   "section": "DROP",
+   "groove": "dropx",
+   "chord_coherence": 754.5,
+   "motion_coherence": 768.7,
+   "shared": 1,
+   "tension": 0.5111
+  },
+  {
+   "bar": 30,
+   "chord": "Bb",
+   "section": "DROP",
+   "groove": "dropx",
+   "chord_coherence": 841.2,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.2508
+  },
+  {
+   "bar": 31,
+   "chord": "F",
+   "section": "DROP",
+   "groove": "dropx",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 32,
+   "chord": "Dm",
+   "section": "DROP",
+   "groove": "dropx",
+   "chord_coherence": 754.5,
+   "motion_coherence": 763.1,
+   "shared": 2,
+   "tension": 0.5292
+  },
+  {
+   "bar": 33,
+   "chord": "Dm",
+   "section": "OUTRO",
+   "groove": "outro",
+   "chord_coherence": 754.5,
+   "motion_coherence": 754.5,
+   "shared": 3,
+   "tension": 0.5567
+  },
+  {
+   "bar": 34,
+   "chord": "Bb",
+   "section": "OUTRO",
+   "groove": "outro",
+   "chord_coherence": 841.2,
+   "motion_coherence": 772.4,
+   "shared": 2,
+   "tension": 0.2211
+  },
+  {
+   "bar": 35,
+   "chord": "F",
+   "section": "OUTRO",
+   "groove": "outro",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  }
+ ]
+}

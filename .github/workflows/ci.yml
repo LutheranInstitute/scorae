@@ -36,6 +36,15 @@ jobs:
           python3 orbit/orbit_midi.py tracks/danubio-azul/danubio.orbit out/danubio-accomp.mid
           python3 -c "import sys, json; sys.path.insert(0,'orbit'); import orbit; s=orbit.parse(open('tracks/danubio-azul/danubio.orbit',encoding='utf-8').read()); p=json.load(open('tracks/danubio-azul/plan.json')); m=sorted(set(b['meter'] for b in s['bars'])); assert s['version']=='0.2-draft' and len(s['bars'])==62==len(p) and m==['3/4','6/8'], (len(s['bars']), m); assert abs(s['length']-70.714)<0.01, s['length']; print('danubio OK', len(s['bars']), 'bars', m, round(s['length'],3), 's')"
           test -z "$(git ls-files '*.wav' '*.mxl' '*.musicxml' 'tracks/danubio-azul/samples/*.sfz')" && echo "no samples or MusicXML committed"
+      - name: Coherence field (Martin 2026 preprint, doi:10.5281/zenodo.23626366) · paper checks + unit tests + tension curves
+        run: |
+          mkdir -p out
+          python3 coherence.py --test
+          for n in orbit/alloy tracks/sixteen-dots/sixteen-dots tracks/danubio-azul/danubio; do
+            b=$(basename $n)
+            python3 coherence.py tension $n.orbit --png out/$b-tension.png --svg out/$b-tension.svg --json out/$b-tension.json > /dev/null
+            python3 -c "import json,sys; a=json.load(open('out/$b-tension.json')); c=json.load(open('docs/coherence/$b-tension.json')); d=max(abs(x['tension']-y['tension']) for x,y in zip(a['bars'],c['bars'])); assert len(a['bars'])==len(c['bars']) and d<1e-3, d; print('$b tension curve matches docs/coherence', len(a['bars']), 'bars')"
+          done
       - name: Quick render of alloy.orbit (proves the rack imports)
         run: |
           python3 orbit/orbit.py orbit/alloy.orbit out/alloy-orbit.mp3
@@ -47,3 +56,4 @@ jobs:
           path: |
             out/alloy-orbit.mp3
             out/alloy-orbit.mid
+            out/*-tension.png

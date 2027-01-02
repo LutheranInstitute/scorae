@@ -46,3 +46,11 @@ THIRD-PARTY SOFTWARE
 
 Evidence ≠ Authority: supervision informs, the human decides.
 Yæl Méndez · #opensourceware · Lutheran Institute
+
+COHERENCE FIELD (coherence.py, docs/coherence.md, docs/coherence/)
+  The mathematics is from Nathaniel A. Martin, «The Coherence Field: Harmony as the Geometry of Arithmetic»,
+  Zenodo preprint v1, 24 October 2026, DOI 10.5281/zenodo.23626366, CC BY 4.0 (a preprint, not peer-reviewed).
+  coherence.py is scoræ's own implementation written from the paper's definitions (GPL-3.0); it contains none
+  of the paper's scripts. docs/coherence.md and the curves in docs/coherence/ are CC BY 4.0, crediting Martin
+  for the coherence field. The twelve-dyad listener data restated in coherence.py (Bowling, Purves & Gill 2018;
+  Schwartz, Howe & Purves 2003) come from the inconData R package of Harrison & Pearce (2020), CC0.

@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1206" height="300" viewBox="0 0 1206 300" font-family="monospace" font-size="10"><rect width="100%" height="100%" fill="#101114"/>
+<text x="50" y="18" fill="#e8e4da" font-size="13">danubio · tension per bar (coherence field)</text>
+<text x="50" y="32" fill="#8a8f99">Martin 2026, doi:10.5281/zenodo.23626366 · preprint · 12-TET extension</text>
+<line x1="50.0" y1="40" x2="50.0" y2="240" stroke="#3a3f4a"/>
+<text x="53.0" y="50" fill="#8a8f99">DELTA</text>
+<text x="59.2" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="77.5" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="95.8" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="114.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="132.5" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="150.8" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="169.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<line x1="178.3" y1="40" x2="178.3" y2="240" stroke="#3a3f4a"/>
+<text x="181.3" y="50" fill="#8a8f99">W1</text>
+<text x="187.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="205.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="224.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="242.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="260.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="279.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="297.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="315.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<line x1="324.8" y1="40" x2="324.8" y2="240" stroke="#3a3f4a"/>
+<text x="327.8" y="50" fill="#8a8f99">PUERTAS DE HIERRO</text>
+<text x="334.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="352.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="370.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Eb</text>
+<text x="389.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Eb</text>
+<text x="407.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="425.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="443.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="462.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<line x1="471.4" y1="40" x2="471.4" y2="240" stroke="#3a3f4a"/>
+<text x="474.4" y="50" fill="#8a8f99">BELGRADO–BUDAPEST</text>
+<text x="480.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">G</text>
+<text x="498.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">G</text>
+<text x="517.2" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">G</text>
+<text x="535.5" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">G</text>
+<text x="553.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">G</text>
+<text x="572.2" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">G</text>
+<text x="590.5" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="608.8" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<line x1="618.0" y1="40" x2="618.0" y2="240" stroke="#3a3f4a"/>
+<text x="621.0" y="50" fill="#8a8f99">BRATISLAVA</text>
+<text x="627.2" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="645.5" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="663.8" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">C</text>
+<text x="682.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">C</text>
+<text x="700.5" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">C</text>
+<text x="718.8" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">C</text>
+<text x="737.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="755.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<line x1="764.6" y1="40" x2="764.6" y2="240" stroke="#3a3f4a"/>
+<text x="767.6" y="50" fill="#8a8f99">VIENA</text>
+<text x="773.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="792.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="810.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="828.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="847.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="865.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Em</text>
+<text x="883.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Em</text>
+<text x="902.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Em</text>
+<text x="920.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Em</text>
+<text x="938.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="957.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="975.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="993.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="1011.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Em</text>
+<text x="1030.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<text x="1048.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">A</text>
+<line x1="1057.7" y1="40" x2="1057.7" y2="240" stroke="#3a3f4a"/>
+<text x="1060.7" y="50" fill="#8a8f99">MANANTIAL</text>
+<text x="1066.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="1085.2" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="1103.5" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="1121.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="1140.2" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="1158.5" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<text x="1176.8" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">D</text>
+<line x1="53.0" y1="240.0" x2="175.3" y2="240.0" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>DELTA mean 0.000</title></line>
+<line x1="181.3" y1="222.3" x2="321.8" y2="222.3" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>W1 mean 0.057</title></line>
+<line x1="327.8" y1="192.8" x2="468.4" y2="192.8" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>PUERTAS DE HIERRO mean 0.151</title></line>
+<line x1="474.4" y1="222.3" x2="615.0" y2="222.3" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>BELGRADO–BUDAPEST mean 0.057</title></line>
+<line x1="621.0" y1="212.0" x2="761.6" y2="212.0" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>BRATISLAVA mean 0.089</title></line>
+<line x1="767.6" y1="167.8" x2="1054.7" y2="167.8" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>VIENA mean 0.231</title></line>
+<line x1="1060.7" y1="229.9" x2="1183.0" y2="229.9" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>MANANTIAL mean 0.032</title></line>
+<polyline points="59.2,240.0 77.5,240.0 95.8,240.0 114.1,240.0 132.5,240.0 150.8,240.0 169.1,240.0 187.4,169.2 205.7,240.0 224.1,240.0 242.4,240.0 260.7,240.0 279.0,169.2 297.4,240.0 315.7,240.0 334.0,150.7 352.3,240.0 370.6,169.2 389.0,240.0 407.3,164.4 425.6,240.0 443.9,169.2 462.3,169.2 480.6,164.4 498.9,240.0 517.2,240.0 535.5,240.0 553.9,240.0 572.2,240.0 590.5,174.0 608.8,240.0 627.2,148.3 645.5,240.0 663.8,174.0 682.1,240.0 700.5,240.0 718.8,240.0 737.1,174.0 755.4,240.0 773.7,148.3 792.1,240.0 810.4,240.0 828.7,240.0 847.0,240.0 865.4,83.4 883.7,66.1 902.0,66.1 920.3,66.1 938.6,161.1 957.0,240.0 975.3,169.2 993.6,240.0 1011.9,83.4 1030.3,161.1 1048.6,240.0 1066.9,169.2 1085.2,240.0 1103.5,240.0 1121.9,240.0 1140.2,240.0 1158.5,240.0 1176.8,240.0" fill="none" stroke="#e06c5e" stroke-width="2"/>
+<circle cx="59.2" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="77.5" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="95.8" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="114.1" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="132.5" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="150.8" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="169.1" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="187.4" cy="169.2" r="2.5" fill="#e0a458"/>
+<circle cx="205.7" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="224.1" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="242.4" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="260.7" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="279.0" cy="169.2" r="2.5" fill="#e0a458"/>
+<circle cx="297.4" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="315.7" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="334.0" cy="150.7" r="2.5" fill="#e0a458"/>
+<circle cx="352.3" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="370.6" cy="169.2" r="2.5" fill="#e0a458"/>
+<circle cx="389.0" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="407.3" cy="164.4" r="2.5" fill="#e0a458"/>
+<circle cx="425.6" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="443.9" cy="169.2" r="2.5" fill="#e0a458"/>
+<circle cx="462.3" cy="169.2" r="2.5" fill="#e0a458"/>
+<circle cx="480.6" cy="164.4" r="2.5" fill="#e0a458"/>
+<circle cx="498.9" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="517.2" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="535.5" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="553.9" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="572.2" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="590.5" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="608.8" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="627.2" cy="148.3" r="2.5" fill="#e0a458"/>
+<circle cx="645.5" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="663.8" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="682.1" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="700.5" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="718.8" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="737.1" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="755.4" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="773.7" cy="148.3" r="2.5" fill="#e0a458"/>
+<circle cx="792.1" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="810.4" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="828.7" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="847.0" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="865.4" cy="83.4" r="2.5" fill="#e0a458"/>
+<circle cx="883.7" cy="66.1" r="2.5" fill="#e0a458"/>
+<circle cx="902.0" cy="66.1" r="2.5" fill="#e0a458"/>
+<circle cx="920.3" cy="66.1" r="2.5" fill="#e0a458"/>
+<circle cx="938.6" cy="161.1" r="2.5" fill="#e0a458"/>
+<circle cx="957.0" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="975.3" cy="169.2" r="2.5" fill="#e0a458"/>
+<circle cx="993.6" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="1011.9" cy="83.4" r="2.5" fill="#e0a458"/>
+<circle cx="1030.3" cy="161.1" r="2.5" fill="#e0a458"/>
+<circle cx="1048.6" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="1066.9" cy="169.2" r="2.5" fill="#e0a458"/>
+<circle cx="1085.2" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="1103.5" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="1121.9" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="1140.2" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="1158.5" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="1176.8" cy="240.0" r="2.5" fill="#e0a458"/>
+<line x1="50" y1="240.0" x2="1186" y2="240.0" stroke="#6a6f7a" stroke-dasharray="3,3"/>
+<text x="4" y="243.0" fill="#8a8f99">0</text><text x="4" y="69.1" fill="#8a8f99">0.56</text>
+<text x="50" y="286" fill="#8a8f99">bar 1 → 62 · 0 = major triad held · 1 = chromatic cluster · blue = section mean</text></svg>

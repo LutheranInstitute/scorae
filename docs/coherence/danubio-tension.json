@@ -1,0 +1,672 @@
+{
+ "tempo": 84.0,
+ "reference_major": 841.2,
+ "floor_cluster": 685.6,
+ "mean_tension": 0.1089,
+ "sections": [
+  {
+   "section": "DELTA",
+   "first_bar": 1,
+   "bars": 7,
+   "mean_tension": 0.0
+  },
+  {
+   "section": "W1",
+   "first_bar": 8,
+   "bars": 8,
+   "mean_tension": 0.0566
+  },
+  {
+   "section": "PUERTAS DE HIERRO",
+   "first_bar": 16,
+   "bars": 8,
+   "mean_tension": 0.151
+  },
+  {
+   "section": "BELGRADO–BUDAPEST",
+   "first_bar": 24,
+   "bars": 8,
+   "mean_tension": 0.0566
+  },
+  {
+   "section": "BRATISLAVA",
+   "first_bar": 32,
+   "bars": 8,
+   "mean_tension": 0.0895
+  },
+  {
+   "section": "VIENA",
+   "first_bar": 40,
+   "bars": 16,
+   "mean_tension": 0.2311
+  },
+  {
+   "section": "MANANTIAL",
+   "first_bar": 56,
+   "bars": 7,
+   "mean_tension": 0.0324
+  }
+ ],
+ "bars": [
+  {
+   "bar": 1,
+   "chord": "A",
+   "section": "DELTA",
+   "groove": "dawn",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 2,
+   "chord": "A",
+   "section": "DELTA",
+   "groove": "dawn",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 3,
+   "chord": "A",
+   "section": "DELTA",
+   "groove": "dawnh",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 4,
+   "chord": "A",
+   "section": "DELTA",
+   "groove": "dawnh",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 5,
+   "chord": "A",
+   "section": "DELTA",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 6,
+   "chord": "A",
+   "section": "DELTA",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 7,
+   "chord": "A",
+   "section": "DELTA",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 8,
+   "chord": "D",
+   "section": "W1",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 770.6,
+   "shared": 1,
+   "tension": 0.2266
+  },
+  {
+   "bar": 9,
+   "chord": "D",
+   "section": "W1",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 10,
+   "chord": "D",
+   "section": "W1",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 11,
+   "chord": "D",
+   "section": "W1",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 12,
+   "chord": "D",
+   "section": "W1",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 13,
+   "chord": "A",
+   "section": "W1",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 770.6,
+   "shared": 1,
+   "tension": 0.2266
+  },
+  {
+   "bar": 14,
+   "chord": "A",
+   "section": "W1",
+   "groove": "waltz",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 15,
+   "chord": "A",
+   "section": "W1",
+   "groove": "waltzt",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 16,
+   "chord": "Bb",
+   "section": "PUERTAS DE HIERRO",
+   "groove": "gate",
+   "chord_coherence": 841.2,
+   "motion_coherence": 752.2,
+   "shared": 0,
+   "tension": 0.286
+  },
+  {
+   "bar": 17,
+   "chord": "Bb",
+   "section": "PUERTAS DE HIERRO",
+   "groove": "gate",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 18,
+   "chord": "Eb",
+   "section": "PUERTAS DE HIERRO",
+   "groove": "gate",
+   "chord_coherence": 841.2,
+   "motion_coherence": 770.6,
+   "shared": 1,
+   "tension": 0.2266
+  },
+  {
+   "bar": 19,
+   "chord": "Eb",
+   "section": "PUERTAS DE HIERRO",
+   "groove": "gate",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 20,
+   "chord": "F",
+   "section": "PUERTAS DE HIERRO",
+   "groove": "gate",
+   "chord_coherence": 841.2,
+   "motion_coherence": 765.9,
+   "shared": 0,
+   "tension": 0.242
+  },
+  {
+   "bar": 21,
+   "chord": "F",
+   "section": "PUERTAS DE HIERRO",
+   "groove": "gate",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 22,
+   "chord": "Bb",
+   "section": "PUERTAS DE HIERRO",
+   "groove": "gate",
+   "chord_coherence": 841.2,
+   "motion_coherence": 770.6,
+   "shared": 1,
+   "tension": 0.2266
+  },
+  {
+   "bar": 23,
+   "chord": "F",
+   "section": "PUERTAS DE HIERRO",
+   "groove": "gate",
+   "chord_coherence": 841.2,
+   "motion_coherence": 770.6,
+   "shared": 1,
+   "tension": 0.2266
+  },
+  {
+   "bar": 24,
+   "chord": "G",
+   "section": "BELGRADO–BUDAPEST",
+   "groove": "lively",
+   "chord_coherence": 841.2,
+   "motion_coherence": 765.9,
+   "shared": 0,
+   "tension": 0.242
+  },
+  {
+   "bar": 25,
+   "chord": "G",
+   "section": "BELGRADO–BUDAPEST",
+   "groove": "lively",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 26,
+   "chord": "G",
+   "section": "BELGRADO–BUDAPEST",
+   "groove": "lively",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 27,
+   "chord": "G",
+   "section": "BELGRADO–BUDAPEST",
+   "groove": "lively",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 28,
+   "chord": "G",
+   "section": "BELGRADO–BUDAPEST",
+   "groove": "lively",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 29,
+   "chord": "G",
+   "section": "BELGRADO–BUDAPEST",
+   "groove": "lively",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 30,
+   "chord": "D",
+   "section": "BELGRADO–BUDAPEST",
+   "groove": "lively",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 31,
+   "chord": "D",
+   "section": "BELGRADO–BUDAPEST",
+   "groove": "lively",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 32,
+   "chord": "F",
+   "section": "BRATISLAVA",
+   "groove": "night",
+   "chord_coherence": 841.2,
+   "motion_coherence": 749.8,
+   "shared": 1,
+   "tension": 0.2935
+  },
+  {
+   "bar": 33,
+   "chord": "F",
+   "section": "BRATISLAVA",
+   "groove": "night",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 34,
+   "chord": "C",
+   "section": "BRATISLAVA",
+   "groove": "night",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 35,
+   "chord": "C",
+   "section": "BRATISLAVA",
+   "groove": "night",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 36,
+   "chord": "C",
+   "section": "BRATISLAVA",
+   "groove": "night",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 37,
+   "chord": "C",
+   "section": "BRATISLAVA",
+   "groove": "night",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 38,
+   "chord": "F",
+   "section": "BRATISLAVA",
+   "groove": "night",
+   "chord_coherence": 841.2,
+   "motion_coherence": 775.4,
+   "shared": 1,
+   "tension": 0.2112
+  },
+  {
+   "bar": 39,
+   "chord": "F",
+   "section": "BRATISLAVA",
+   "groove": "nightt",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 40,
+   "chord": "D",
+   "section": "VIENA",
+   "groove": "viena",
+   "chord_coherence": 841.2,
+   "motion_coherence": 749.8,
+   "shared": 1,
+   "tension": 0.2935
+  },
+  {
+   "bar": 41,
+   "chord": "D",
+   "section": "VIENA",
+   "groove": "vienat",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 42,
+   "chord": "D",
+   "section": "VIENA",
+   "groove": "viena",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 43,
+   "chord": "D",
+   "section": "VIENA",
+   "groove": "viena",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 44,
+   "chord": "D",
+   "section": "VIENA",
+   "groove": "viena",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 45,
+   "chord": "Em",
+   "section": "VIENA",
+   "groove": "viena",
+   "chord_coherence": 754.5,
+   "motion_coherence": 771.8,
+   "shared": 0,
+   "tension": 0.5012
+  },
+  {
+   "bar": 46,
+   "chord": "Em",
+   "section": "VIENA",
+   "groove": "viena",
+   "chord_coherence": 754.5,
+   "motion_coherence": 754.5,
+   "shared": 3,
+   "tension": 0.5567
+  },
+  {
+   "bar": 47,
+   "chord": "Em",
+   "section": "VIENA",
+   "groove": "viena",
+   "chord_coherence": 754.5,
+   "motion_coherence": 754.5,
+   "shared": 3,
+   "tension": 0.5567
+  },
+  {
+   "bar": 48,
+   "chord": "Em",
+   "section": "VIENA",
+   "groove": "viena",
+   "chord_coherence": 754.5,
+   "motion_coherence": 754.5,
+   "shared": 3,
+   "tension": 0.5567
+  },
+  {
+   "bar": 49,
+   "chord": "A",
+   "section": "VIENA",
+   "groove": "climax",
+   "chord_coherence": 841.2,
+   "motion_coherence": 762.5,
+   "shared": 1,
+   "tension": 0.2526
+  },
+  {
+   "bar": 50,
+   "chord": "A",
+   "section": "VIENA",
+   "groove": "climax",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 51,
+   "chord": "D",
+   "section": "VIENA",
+   "groove": "crash",
+   "chord_coherence": 841.2,
+   "motion_coherence": 770.6,
+   "shared": 1,
+   "tension": 0.2266
+  },
+  {
+   "bar": 52,
+   "chord": "D",
+   "section": "VIENA",
+   "groove": "climax",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 53,
+   "chord": "Em",
+   "section": "VIENA",
+   "groove": "climax",
+   "chord_coherence": 754.5,
+   "motion_coherence": 771.8,
+   "shared": 0,
+   "tension": 0.5012
+  },
+  {
+   "bar": 54,
+   "chord": "A",
+   "section": "VIENA",
+   "groove": "climax",
+   "chord_coherence": 841.2,
+   "motion_coherence": 762.5,
+   "shared": 1,
+   "tension": 0.2526
+  },
+  {
+   "bar": 55,
+   "chord": "A",
+   "section": "VIENA",
+   "groove": "rest",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 56,
+   "chord": "D",
+   "section": "MANANTIAL",
+   "groove": "spring",
+   "chord_coherence": 841.2,
+   "motion_coherence": 770.6,
+   "shared": 1,
+   "tension": 0.2266
+  },
+  {
+   "bar": 57,
+   "chord": "D",
+   "section": "MANANTIAL",
+   "groove": "spring",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 58,
+   "chord": "D",
+   "section": "MANANTIAL",
+   "groove": "spring",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 59,
+   "chord": "D",
+   "section": "MANANTIAL",
+   "groove": "spring",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 60,
+   "chord": "D",
+   "section": "MANANTIAL",
+   "groove": "spring",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 61,
+   "chord": "D",
+   "section": "MANANTIAL",
+   "groove": "spring",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  },
+  {
+   "bar": 62,
+   "chord": "D",
+   "section": "MANANTIAL",
+   "groove": "fin",
+   "chord_coherence": 841.2,
+   "motion_coherence": 841.2,
+   "shared": 3,
+   "tension": 0.0
+  }
+ ]
+}

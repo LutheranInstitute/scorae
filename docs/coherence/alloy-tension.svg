@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="monospace" font-size="10"><rect width="100%" height="100%" fill="#101114"/>
+<text x="50" y="18" fill="#e8e4da" font-size="13">alloy · tension per bar (coherence field)</text>
+<text x="50" y="32" fill="#8a8f99">Martin 2026, doi:10.5281/zenodo.23626366 · preprint · 12-TET extension</text>
+<line x1="50.0" y1="40" x2="50.0" y2="240" stroke="#3a3f4a"/>
+<text x="53.0" y="50" fill="#8a8f99">INTRO</text>
+<text x="59.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="77.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Em</text>
+<text x="96.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Dm</text>
+<text x="115.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<line x1="124.3" y1="40" x2="124.3" y2="240" stroke="#3a3f4a"/>
+<text x="127.3" y="50" fill="#8a8f99">VERSE</text>
+<text x="133.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="152.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Em</text>
+<text x="170.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Dm</text>
+<text x="189.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="207.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="226.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Em</text>
+<text x="245.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Dm</text>
+<text x="263.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="282.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Gm</text>
+<text x="300.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="319.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="337.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Dm</text>
+<line x1="347.1" y1="40" x2="347.1" y2="240" stroke="#3a3f4a"/>
+<text x="350.1" y="50" fill="#8a8f99">BUILD</text>
+<text x="356.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Gm</text>
+<text x="375.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="393.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="412.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Dm</text>
+<line x1="421.4" y1="40" x2="421.4" y2="240" stroke="#3a3f4a"/>
+<text x="424.4" y="50" fill="#8a8f99">DROP</text>
+<text x="430.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Gm</text>
+<text x="449.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="467.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="486.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Dm</text>
+<text x="505.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Gm</text>
+<text x="523.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="542.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="560.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Dm</text>
+<text x="579.3" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Gm</text>
+<text x="597.9" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="616.4" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<text x="635.0" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Dm</text>
+<line x1="644.3" y1="40" x2="644.3" y2="240" stroke="#3a3f4a"/>
+<text x="647.3" y="50" fill="#8a8f99">OUTRO</text>
+<text x="653.6" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Dm</text>
+<text x="672.1" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">Bb</text>
+<text x="690.7" y="254" fill="#e8e4da" text-anchor="middle" font-size="9">F</text>
+<line x1="53.0" y1="139.3" x2="121.3" y2="139.3" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>INTRO mean 0.322</title></line>
+<line x1="127.3" y1="122.3" x2="344.1" y2="122.3" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>VERSE mean 0.377</title></line>
+<line x1="350.1" y1="122.7" x2="418.4" y2="122.7" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>BUILD mean 0.376</title></line>
+<line x1="424.4" y1="122.7" x2="641.3" y2="122.7" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>DROP mean 0.376</title></line>
+<line x1="647.3" y1="137.0" x2="697.0" y2="137.0" stroke="#7fb3d5" stroke-width="3" opacity="0.8"><title>OUTRO mean 0.330</title></line>
+<polyline points="59.3,240.0 77.9,70.7 96.4,75.5 115.0,170.9 133.6,174.0 152.1,70.7 170.7,75.5 189.3,170.9 207.9,174.0 226.4,70.7 245.0,75.5 263.6,170.9 282.1,74.7 300.7,161.7 319.3,174.0 337.9,74.7 356.4,80.3 375.0,161.7 393.6,174.0 412.1,74.7 430.7,80.3 449.3,161.7 467.9,174.0 486.4,74.7 505.0,80.3 523.6,161.7 542.1,174.0 560.7,74.7 579.3,80.3 597.9,161.7 616.4,174.0 635.0,74.7 653.6,66.1 672.1,170.9 690.7,174.0" fill="none" stroke="#e06c5e" stroke-width="2"/>
+<circle cx="59.3" cy="240.0" r="2.5" fill="#e0a458"/>
+<circle cx="77.9" cy="70.7" r="2.5" fill="#e0a458"/>
+<circle cx="96.4" cy="75.5" r="2.5" fill="#e0a458"/>
+<circle cx="115.0" cy="170.9" r="2.5" fill="#e0a458"/>
+<circle cx="133.6" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="152.1" cy="70.7" r="2.5" fill="#e0a458"/>
+<circle cx="170.7" cy="75.5" r="2.5" fill="#e0a458"/>
+<circle cx="189.3" cy="170.9" r="2.5" fill="#e0a458"/>
+<circle cx="207.9" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="226.4" cy="70.7" r="2.5" fill="#e0a458"/>
+<circle cx="245.0" cy="75.5" r="2.5" fill="#e0a458"/>
+<circle cx="263.6" cy="170.9" r="2.5" fill="#e0a458"/>
+<circle cx="282.1" cy="74.7" r="2.5" fill="#e0a458"/>
+<circle cx="300.7" cy="161.7" r="2.5" fill="#e0a458"/>
+<circle cx="319.3" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="337.9" cy="74.7" r="2.5" fill="#e0a458"/>
+<circle cx="356.4" cy="80.3" r="2.5" fill="#e0a458"/>
+<circle cx="375.0" cy="161.7" r="2.5" fill="#e0a458"/>
+<circle cx="393.6" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="412.1" cy="74.7" r="2.5" fill="#e0a458"/>
+<circle cx="430.7" cy="80.3" r="2.5" fill="#e0a458"/>
+<circle cx="449.3" cy="161.7" r="2.5" fill="#e0a458"/>
+<circle cx="467.9" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="486.4" cy="74.7" r="2.5" fill="#e0a458"/>
+<circle cx="505.0" cy="80.3" r="2.5" fill="#e0a458"/>
+<circle cx="523.6" cy="161.7" r="2.5" fill="#e0a458"/>
+<circle cx="542.1" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="560.7" cy="74.7" r="2.5" fill="#e0a458"/>
+<circle cx="579.3" cy="80.3" r="2.5" fill="#e0a458"/>
+<circle cx="597.9" cy="161.7" r="2.5" fill="#e0a458"/>
+<circle cx="616.4" cy="174.0" r="2.5" fill="#e0a458"/>
+<circle cx="635.0" cy="74.7" r="2.5" fill="#e0a458"/>
+<circle cx="653.6" cy="66.1" r="2.5" fill="#e0a458"/>
+<circle cx="672.1" cy="170.9" r="2.5" fill="#e0a458"/>
+<circle cx="690.7" cy="174.0" r="2.5" fill="#e0a458"/>
+<line x1="50" y1="240.0" x2="700" y2="240.0" stroke="#6a6f7a" stroke-dasharray="3,3"/>
+<text x="4" y="243.0" fill="#8a8f99">0</text><text x="4" y="69.1" fill="#8a8f99">0.56</text>
+<text x="50" y="286" fill="#8a8f99">bar 1 → 35 · 0 = major triad held · 1 = chromatic cluster · blue = section mean</text></svg>
